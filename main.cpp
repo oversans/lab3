@@ -45,15 +45,16 @@ int main()
             }
             else if (p == 3)
             {
-                sortSimple(arr, n);
+                sortInsert(arr, n);
             }
             else if (p == 4)
             {
-                sortSimple(arr, n);
+                sortSelect(arr, n);
             }
             else if (p == 5)
             {
-                sortSimple(arr, n);
+                int *mass = massCreate(n);
+                sortMerge(arr, mass, 0, n-1);
             }
             else
             {
