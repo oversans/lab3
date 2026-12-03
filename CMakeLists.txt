@@ -5,7 +5,7 @@ project(lab3 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(lab3 main.cpp head.h sortSimple.cpp mass.cpp)
+add_executable(lab3 main.cpp head.h sortSimple.cpp mass.cpp sortBubble.cpp)
 
 include(GNUInstallDirs)
 install(TARGETS lab3

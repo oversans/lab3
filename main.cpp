@@ -8,6 +8,7 @@ int main()
 {
     size_t n;
     int i;
+    int p;
     printf("Введите размер массива: ");
     int check = scanf("%zu", &n);
     if (check != 1 || n <= 0)
@@ -24,8 +25,44 @@ int main()
             printf("%d ", arr[i]);
         }
         printf("\n");
-        sortSimple(arr, n);
-        printf("отсортированный простой сортировкой массив:");
+
+
+        printf("выберети алгоритм сортировки: 1-простой 2-обменный 3-вставками 4-выбором 5-слиянием");
+        int check = scanf("%d", &p);
+        if (check != 1)
+        {
+            printf("Ошибка");
+        }
+        else
+        {
+            if (p == 1)
+            {
+                sortSimple(arr, n);
+            }
+            else if (p == 2)
+            {
+                sortBubble(arr, n);
+            }
+            else if (p == 3)
+            {
+                sortSimple(arr, n);
+            }
+            else if (p == 4)
+            {
+                sortSimple(arr, n);
+            }
+            else if (p == 5)
+            {
+                sortSimple(arr, n);
+            }
+            else
+            {
+                printf("Ошибка");
+                return 0;
+            }
+        }
+
+        printf("отсортированный массив:");
         for (i = 0; i < n; i++)
         {
             printf("%d ", arr[i]);
