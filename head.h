@@ -3,6 +3,7 @@
 #include <stdlib.h>
 
 int* massCreate(size_t n);
+void sortSimple(int*data, size_t n);
 
 
 #endif // HEAD_H

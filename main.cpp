@@ -24,6 +24,13 @@ int main()
             printf("%d ", arr[i]);
         }
         printf("\n");
+        sortSimple(arr, n);
+        printf("отсортированный простой сортировкой массив:");
+        for (i = 0; i < n; i++)
+        {
+            printf("%d ", arr[i]);
+        }
+        printf("\n");
     }
 
 }
