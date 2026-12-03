@@ -1,9 +1,29 @@
-#include <iostream>
+#include <stdio.h>
+#include <stdlib.h>
+#include "head.h"
 
-using namespace std;
+//using namespace std;
 
 int main()
 {
-    cout << "Hello World!" << endl;
-    return 0;
+    size_t n;
+    int i;
+    printf("Введите размер массива: ");
+    int check = scanf("%zu", &n);
+    if (check != 1 || n <= 0)
+    {
+        printf("Ошибка");
+    }
+    else
+    {
+
+        int *arr = massCreate(n);
+        printf("Исходный массив:");
+        for (i = 0; i < n; i++)
+        {
+            printf("%d ", arr[i]);
+        }
+        printf("\n");
+    }
+
 }
